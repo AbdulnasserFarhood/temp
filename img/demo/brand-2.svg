@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9C97A"/>
+      <stop offset="1" stop-color="#B8872B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#F1E9DA"/>
+  <rect x="44" y="44" width="1112" height="812" fill="none" stroke="#2B2118" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="58" y="58" width="1084" height="784" fill="none" stroke="#2B2118" stroke-opacity=".1" stroke-width="1"/>
+
+  <circle cx="390" cy="450" r="235" fill="#2B2118"/>
+  <circle cx="390" cy="450" r="207" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <text x="390" y="548" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="290" fill="#F1E9DA">K</text>
+  <path d="M390 172 l17 25 -17 25 -17 -25 z" fill="url(#gold)"/>
+
+  <text x="690" y="425" font-family="Georgia,'Times New Roman',serif" font-size="104" letter-spacing="16" fill="#2B2118">KANZ</text>
+  <text x="694" y="482" font-family="'Segoe UI',Arial,sans-serif" font-size="20" letter-spacing="8" fill="#8A6D3B">PRECIOUS GOODS</text>
+  <rect x="694" y="514" width="60" height="4" rx="2" fill="#C89B3C"/>
+
+  <g transform="translate(694,612)">
+    <circle cx="0" cy="0" r="42" fill="#2B2118"/>
+    <text x="0" y="16" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="46" fill="#F1E9DA">K</text>
+    <circle cx="112" cy="0" r="42" fill="none" stroke="#2B2118" stroke-width="6"/>
+    <text x="112" y="15" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="42" fill="#2B2118">K</text>
+    <rect x="182" y="-30" width="84" height="60" rx="6" fill="#C89B3C" opacity=".25"/>
+    <text x="224" y="12" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="44" fill="#2B2118">K</text>
+  </g>
+  <text x="694" y="700" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8A6D3B">LOGO VARIATIONS</text>
+
+  <text x="70" y="826" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8A6D3B">KANZ — BRAND MARK &amp; MONOGRAM</text>
+</svg>

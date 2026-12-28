@@ -7,9 +7,9 @@
   <meta name="description" content="Graphic designer: brand identities, logos, packaging, motion and social media design.">
   <meta property="og:title" content="Abdulnasser Farhood | Bold Line">
   <meta property="og:type" content="profile">
-  <meta property="og:image" content="https://cdn.dribbble.com/userupload/42799914/file/original-f308b37b0db9dbb09099e77a13d811d5.jpg?resize=1200x0">
+  <meta property="og:image" content="img/demo/brand-1.svg">
   <meta name="theme-color" content="#0A0C16">
-  <link rel="preload" as="image" href="https://cdn.dribbble.com/userupload/42799914/file/original-f308b37b0db9dbb09099e77a13d811d5.jpg?resize=1600x0">
+  <link rel="preload" as="image" href="img/demo/brand-1.svg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -17,7 +17,7 @@
     "name": "Abdulnasser Farhood",
     "alternateName": "Bold Line",
     "description": "Graphic designer specializing in brand identities, logos, packaging and social media design.",
-    "url": "https://boldline.example.com",
+    "url": "https://boldlinegraphicdesign.github.io/BoldLine_Portfolio/",
     "sameAs": ["https://dribbble.com/boldline"],
     "jobTitle": "Graphic Designer"
   }
@@ -42,6 +42,7 @@
         <a class="mark" href="#"><i></i>Bold Line</a>
         <nav class="top-nav">
           <a href="#work" data-t="navWork"></a>
+          <a href="#services" data-t="navServices"></a>
           <a href="#about" data-t="navAbout"></a>
           <a href="#contact" class="keep" data-t="navContact"></a>
         </nav>
@@ -87,6 +88,14 @@
       <div class="marquee"><ul class="marquee-track" id="brands"></ul></div>
     </section>
 
+    <section class="wrap" id="services" aria-labelledby="h-services">
+      <div class="head">
+        <h2 id="h-services" data-t="servicesTitle"></h2>
+        <p data-t="servicesNote"></p>
+      </div>
+      <div class="services" id="servicesList"></div>
+    </section>
+
     <section class="wrap" id="about" aria-labelledby="h-about">
       <div class="head"><h2 id="h-about" data-t="aboutTitle"></h2></div>
       <div class="about">
@@ -122,12 +131,12 @@
     </div>
   </dialog>
 
+  <button class="top-btn" id="topBtn" type="button" aria-label="أعلى الصفحة">↑</button>
+
   <script src="js/data/content.js"></script>
   <script src="js/data/shots.js"></script>
   <script src="js/gallery.js"></script>
   <script src="js/lightbox.js"></script>
   <script src="js/main.js"></script>
-
-  <button class="top-btn" id="topBtn" type="button" aria-label="أعلى الصفحة">↑</button>
 </body>
 </html>

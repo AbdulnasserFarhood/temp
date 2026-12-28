@@ -19,7 +19,9 @@ window.Lightbox = (function () {
     img.alt = s.title;
     title.textContent = s.title;
     count.textContent = (cur + 1) + ' / ' + list.length;
-    link.href = s.url || Gallery.shotUrl(s.id);
+    const url = 'url' in s ? s.url : Gallery.shotUrl(s.id);
+    link.hidden = !url;
+    if (url) link.href = url;
     img.style.animation = 'none'; void img.offsetWidth; img.style.animation = '';
     preload(cur + 1); preload(cur - 1);
   }

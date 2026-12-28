@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#fff" stroke-opacity=".05"/>
+    </pattern>
+    <pattern id="diag" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="12" height="28" fill="#fff" opacity=".16"/>
+    </pattern>
+    <pattern id="pdots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="4" fill="#fff" opacity=".28"/>
+    </pattern>
+    <clipPath id="c1"><rect x="110" y="200" width="360" height="440" rx="18"/></clipPath>
+    <clipPath id="c2"><rect x="530" y="200" width="270" height="210" rx="16"/></clipPath>
+    <clipPath id="c3"><rect x="830" y="200" width="260" height="210" rx="16"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="#141E5C"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+
+  <text x="70" y="104" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="46" letter-spacing="14" fill="#F2ECDD">SADA</text>
+  <text x="72" y="138" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8F9BD8">PACKAGING SYSTEM — 2026</text>
+
+  <rect x="110" y="200" width="360" height="440" rx="18" fill="#F2ECDD"/>
+  <g clip-path="url(#c1)">
+    <circle cx="290" cy="680" r="250" fill="#4462FF"/>
+    <circle cx="290" cy="680" r="165" fill="#F2ECDD"/>
+    <circle cx="290" cy="680" r="85" fill="#4462FF"/>
+  </g>
+  <text x="142" y="262" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="6" fill="#141E5C">SADA</text>
+  <rect x="142" y="278" width="42" height="4" rx="2" fill="#FF7A59"/>
+  <text x="142" y="304" font-family="'Segoe UI',Arial,sans-serif" font-size="10" letter-spacing="3" fill="#6B6B7A">HOME COLLECTION</text>
+
+  <rect x="530" y="200" width="270" height="210" rx="16" fill="#4462FF"/>
+  <g clip-path="url(#c2)"><rect x="530" y="200" width="270" height="210" fill="url(#diag)"/></g>
+  <text x="554" y="380" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="20" letter-spacing="5" fill="#fff">SADA</text>
+
+  <rect x="830" y="200" width="260" height="210" rx="16" fill="#FF7A59"/>
+  <g clip-path="url(#c3)"><rect x="830" y="200" width="260" height="210" fill="url(#pdots)"/></g>
+  <text x="854" y="380" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="20" letter-spacing="5" fill="#3A1E14">SADA</text>
+
+  <rect x="530" y="450" width="270" height="190" rx="16" fill="#F2ECDD"/>
+  <rect x="558" y="486" width="120" height="16" rx="8" fill="#4462FF"/>
+  <rect x="558" y="514" width="180" height="10" rx="5" fill="#C9C4B6"/>
+  <rect x="558" y="534" width="150" height="10" rx="5" fill="#C9C4B6"/>
+  <text x="558" y="602" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="18" letter-spacing="5" fill="#141E5C">SADA</text>
+
+  <rect x="830" y="450" width="260" height="190" rx="16" fill="#1D2A75" stroke="#fff" stroke-opacity=".18"/>
+  <text x="960" y="572" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="40" letter-spacing="8" fill="#8F9BD8">SADA</text>
+  <rect x="904" y="592" width="112" height="4" rx="2" fill="#4462FF"/>
+
+  <text x="70" y="836" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8F9BD8">SIX-SKU SYSTEM · BOXES &amp; SLEEVES</text>
+  <text x="1130" y="836" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8F9BD8">© 2026</text>
+</svg>

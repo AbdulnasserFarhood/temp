@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <rect width="1200" height="900" fill="#F5B83D"/>
+  <text x="80" y="92" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="5" fill="#161A2E">TITLE SEQUENCE</text>
+  <text x="1120" y="92" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="5" fill="#161A2E">00:12</text>
+
+  <circle cx="900" cy="330" r="212" fill="none" stroke="#161A2E" stroke-opacity=".18" stroke-width="3"/>
+  <circle cx="900" cy="330" r="165" fill="#2340FF"/>
+  <polygon points="862,268 862,392 964,330" fill="#fff"/>
+
+  <text x="64" y="548" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-size="300" letter-spacing="-10" fill="#161A2E">PLAY</text>
+
+  <line x1="80" y1="720" x2="1120" y2="720" stroke="#161A2E" stroke-width="4"/>
+  <g fill="#161A2E">
+    <rect x="212" y="712" width="16" height="16" transform="rotate(45 220 720)"/>
+    <rect x="472" y="712" width="16" height="16" transform="rotate(45 480 720)"/>
+    <rect x="752" y="712" width="16" height="16" transform="rotate(45 760 720)"/>
+    <rect x="1002" y="712" width="16" height="16" transform="rotate(45 1010 720)"/>
+  </g>
+  <line x1="600" y1="678" x2="600" y2="762" stroke="#2340FF" stroke-width="4"/>
+  <circle cx="600" cy="720" r="14" fill="#2340FF" stroke="#F5B83D" stroke-width="4"/>
+
+  <text x="80" y="836" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#161A2E">BOLD LINE — MOTION</text>
+  <text x="1120" y="836" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#161A2E">FRAME 048</text>
+</svg>

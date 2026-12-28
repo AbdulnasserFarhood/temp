@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4462FF"/>
+      <stop offset="1" stop-color="#FF5C8A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".2" cy=".1" r=".6">
+      <stop offset="0" stop-color="#4462FF" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#4462FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="#101426"/>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+
+  <text x="100" y="120" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="40" letter-spacing="8" fill="#F3EEE4">SOCIAL CAMPAIGN</text>
+  <text x="102" y="158" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8C93AB">POSTS · STORIES · COVERS</text>
+
+  <g transform="rotate(-6 270 430)" filter="url(#sh)">
+    <rect x="120" y="280" width="300" height="300" rx="28" fill="url(#g1)"/>
+    <text x="150" y="470" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-size="130" fill="#fff">01</text>
+    <text x="152" y="526" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="5" fill="#fff">NEW DROP</text>
+    <circle cx="372" cy="342" r="12" fill="#fff" opacity=".55"/>
+  </g>
+
+  <g transform="rotate(3 570 420)" filter="url(#sh)">
+    <rect x="420" y="270" width="300" height="300" rx="28" fill="#F2ECDD"/>
+    <text x="570" y="398" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="82" fill="#161A2E">SALE</text>
+    <text x="570" y="484" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-size="64" fill="#2340FF">50%</text>
+    <text x="570" y="532" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="3" fill="#6B6B7A">— THIS WEEK ONLY —</text>
+  </g>
+
+  <g transform="rotate(7 850 440)" filter="url(#sh)">
+    <rect x="700" y="290" width="300" height="300" rx="28" fill="#1C2450" stroke="#fff" stroke-opacity=".14"/>
+    <polygon points="850,360 867.6,405.7 916.6,408.4 878.5,439.3 891.1,486.6 850,460 808.9,486.6 821.5,439.3 783.4,408.4 832.4,405.7" fill="#C6F36B"/>
+    <text x="850" y="556" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="16" letter-spacing="5" fill="#C6F36B">LIVE NOW</text>
+  </g>
+
+  <text x="100" y="836" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8C93AB">BOLD LINE — SOCIAL KIT</text>
+  <text x="1100" y="836" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="14" letter-spacing="4" fill="#8C93AB">04 / 12</text>
+</svg>

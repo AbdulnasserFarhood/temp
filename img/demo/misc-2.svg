@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <circle cx="5" cy="5" r="4.5" fill="#E2574C" opacity=".5"/>
+    </pattern>
+    <pattern id="dotsfine" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.6" fill="#F0A29B" opacity=".5"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#F6E7C6"/>
+  <rect x="0" y="620" width="340" height="280" fill="url(#dots)" opacity=".55"/>
+  <rect x="980" y="0" width="220" height="240" fill="url(#dots)" opacity=".55"/>
+
+  <rect x="36" y="36" width="1128" height="828" rx="8" fill="#FFEFC2" stroke="#181818" stroke-width="12"/>
+  <rect x="42" y="42" width="1116" height="816" fill="url(#dotsfine)" opacity=".35"/>
+
+  <circle cx="600" cy="480" r="290" fill="#FFD23F" stroke="#181818" stroke-width="10"/>
+
+  <polygon points="540,120 360,480 520,480 430,800 820,380 600,380 700,120" fill="#FFD23F" stroke="#181818" stroke-width="12" stroke-linejoin="round"/>
+
+  <g transform="rotate(-4 760 420)">
+    <polygon points="600,520 540,650 700,548" fill="#fff" stroke="#181818" stroke-width="12" stroke-linejoin="round"/>
+    <ellipse cx="760" cy="420" rx="240" ry="140" fill="#fff" stroke="#181818" stroke-width="12"/>
+    <text x="760" y="460" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-weight="900" font-size="104" letter-spacing="2" fill="#E2574C" stroke="#181818" stroke-width="4">KAPOW!</text>
+  </g>
+
+  <rect x="70" y="70" width="366" height="74" fill="#FFD23F" stroke="#181818" stroke-width="8"/>
+  <text x="90" y="117" font-family="'Arial Black','Segoe UI',sans-serif" font-weight="900" font-size="21" fill="#181818">MEANWHILE, AT THE STUDIO…</text>
+
+  <g transform="rotate(8 1030 158)">
+    <path d="M1030 110 1042 146 1078 158 1042 170 1030 206 1018 170 982 158 1018 146Z" fill="#fff" stroke="#181818" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(-10 170 700)">
+    <path d="M170 664 180 692 208 702 180 712 170 740 160 712 132 702 160 692Z" fill="#4462FF" stroke="#181818" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

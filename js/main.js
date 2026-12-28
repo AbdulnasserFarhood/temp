@@ -50,6 +50,9 @@
     $('#contactLinks').innerHTML = CONTENT.contact.map(c =>
       `<a class="btn ${c.primary ? 'solid' : 'ghost'}" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c[lang])}</a>`).join('');
 
+    $('#servicesList').innerHTML = CONTENT.services.map((s, i) =>
+      `<article class="card service"><span class="num">${String(i + 1).padStart(2, '0')}</span><h3>${esc(s[lang].title)}</h3><p>${esc(s[lang].desc)}</p></article>`).join('');
+
     watchSections();
   }
 
